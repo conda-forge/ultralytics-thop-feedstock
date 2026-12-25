@@ -1,5 +1,5 @@
 context:
-  version: "2.2.6"
+  version: "2.2.7"
 
 package:
   name: ultralytics-thop
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/u/ultralytics-thop/ultralytics_thop-${{ version }}.tar.gz
-    sha256: fef78836b846c55f682d37c2e413aad481ecf996160b4f716edd9bc72de45bb0
+    sha256: b039be024a50a1994731736c739ba5302a84a987b94ebaf98514e08b73c6b60e
 
 build:
   number: 0
